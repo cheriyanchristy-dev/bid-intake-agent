@@ -1,0 +1,9 @@
+__pycache__/
+.claude/
+.DS_Store
+.env
+.venv/
+credentials.json
+logs/
+previews/
+token.json
